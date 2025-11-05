@@ -1,0 +1,93 @@
+.sharp{
+    width: 100%;
+    height: 500px;
+
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+    .sharp-center{
+        width: 90%;
+        height: 100%;
+        border: 1px solid rgb(200, 197, 197);
+        border-radius: 13px;
+        background-color: white;
+        .sharp-center-item{
+            width: 100%;
+            height: 15%;
+            
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            img{
+                width: 24px;
+                height: 24px;
+                padding-left: 8px;
+                padding-top: 8px;
+            }
+            p{
+                font-size: 21px;
+                font-weight: bold;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            }
+        }
+
+        .swiper {
+            width: 100%;
+            height: 85%;
+
+          }
+      
+          .swiper-slide {
+            text-align: center;
+            font-size: 18px;
+            background: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+            .swiper-slide-item{
+                width: 100%;
+                height: 100%;
+                .swiper-slide-item-center{
+                    width: 100%;
+                    height: 34%;
+                    
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    column-gap: 10px;
+                    padding-right: 10px;
+                    
+                    img{
+                        width: 86px;
+                        height: 86px;
+                        
+
+                    }
+                    span{
+                        font-weight: bold;
+                        font-size: 30px;
+                        color:#5AB2FF;
+                    }
+                    p{
+                        font-size: 13px;
+                        font-weight: bold;
+                        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                        line-height: 26px;
+                        
+                        
+
+                    }
+
+                }
+            }
+          }
+      
+          .swiper-slide img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          }
+    }
+}

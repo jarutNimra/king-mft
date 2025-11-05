@@ -1,0 +1,191 @@
+.remodify{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+    .remodify-center{
+        width: 90%;
+        height: 100%;
+        border: 1px solid rgb(182, 167, 167);
+        border-radius: 13px;
+        background-color: white;
+        .remodify-center-item{
+            width: 100%;
+            height: 15%;
+           
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            p{
+                font-size: 17px;
+                font-weight: bold;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                padding-right: 18px;
+            }
+            a{
+                font-size: 13px;
+                font-weight: bold;
+                color: black;
+                display: flex;
+                align-items: center;
+                padding-left: 18px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                img{
+                    width: 20px;
+                    height: 20px;
+                    padding-top: 4px;
+                }
+            }
+        }
+        .swiper {
+            width: 100%;
+            height: 84%;
+          }
+      
+          .swiper-slide {
+            text-align: center;
+            font-size: 18px;
+            background: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-left: 1px solid rgb(210, 209, 209);
+            .swiper-slide-item{
+                width: 100%;
+                height: 100%;
+                
+                .swiper-slide-item-header{
+                    width: 100%;
+                    height: 10%;
+                    
+                    display: flex;
+                    justify-content:flex-start;
+                    align-items: flex-end;
+                    img{
+                    width: 64px;
+                    height: 14px;
+                    padding-right:10px ;    
+                    }
+                }
+                .swiper-slide-item-center{
+
+                    width: 100%;
+                    height: 45%;
+                    
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                    }
+                }
+                .swiper-slide-item-plus{
+                    width: 100%;
+                    height: 10%;
+                   
+                    .swiper-slide-item-plus-cover{
+                        width: 15%;
+                        height: 60%;
+                        border-radius: 50%;
+                       background-color: orange;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        position: relative;
+                        right: 20px;
+                        bottom: 55px;
+                        img{
+                            width: 18px;
+                            height: 18px;
+                        }
+                        
+                    }
+                }
+                .swiper-slide-item-bottom{
+                    width: 100%;
+                    height: 10%;
+                  
+                    position: relative;
+                    bottom: 50px;
+                    display: flex;
+                    
+                    p{
+                        font-size: 13px;
+                        font-weight:bold ;
+                        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                        padding-right: 7px;
+
+                    }
+                }
+                .swiper-slide-item-end{
+                    width: 100%;
+                    
+                    
+                    display: flex;
+                    align-items: center;
+                    column-gap: 85px;
+                    .sale{
+                        width: 100%;
+                        height: 100%;
+                        position: relative;
+                        top: 7px;
+                        .sale-super{
+                            width: 20%;
+                            height: 12%;
+                            padding: 3px 15px;
+                            border-radius: 10px;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            background-color: red;
+                            font-size: 12px;
+                            font-weight: bold;
+                            color: white;
+                        
+                        }
+                        
+                    }
+                    .price{
+                        width: 100%;
+                        height: 100%;
+                        font-size: 16px;
+                        font-weight: bold;
+                        display: flex;
+                        
+                        padding-left: 8px;
+                        img{
+                            width: 16px;
+                            height: 16px;
+                        }
+                    }
+                }
+                .swiper-slide-item-real-price{
+                    width: 100%;
+                    height: 7%;
+
+                    display: flex;
+                    justify-content: flex-end;
+                    align-items: center;
+                    
+                    div{
+                        font-size: 12px;
+                        text-decoration: line-through;
+                        padding-left: 25px;    
+                    }
+                    
+ 
+                }
+
+            }
+          }
+      
+          .swiper-slide img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          }
+    }
+}

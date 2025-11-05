@@ -1,0 +1,23 @@
+.end{
+    width: 100%;
+    height: 45px;
+    
+    
+    .end-center{
+        width: 35%;
+        height: 100%;
+        .end-center-item{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            
+            column-gap: 18px;
+            padding-right: 15px;
+            p{
+                font-size: 15px;
+                
+
+            }
+        }
+    }
+}

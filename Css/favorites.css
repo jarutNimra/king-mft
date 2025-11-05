@@ -1,0 +1,110 @@
+.favorites {
+  width: 100%;
+  height: 410px;
+  margin-bottom: 15px;
+  margin-top: 10px;
+
+  .favorites-header {
+    width: 100%;
+    height: 45px;
+
+    display: flex;
+    justify-content: center;
+    .favorite-header-center {
+      width: 86%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      border-top: 1px solid rgb(230, 227, 227);
+      border-right: 1px solid rgb(230, 227, 227);
+      border-left: 1px solid rgb(230, 227, 227);
+      border-radius: 10px;
+    }
+    p {
+      width: 90%;
+      height: 100%;
+      font-size: 21px;
+      font-weight: bold;
+      font-family: yekan;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      right: 50px;
+      img {
+        width: 24px;
+        height: 24px;
+      }
+    }
+    a {
+      font-size: 14px;
+      font-weight: bold;
+      color: lightblue;
+      display: flex;
+      align-items: center;
+    }
+  }
+  .favorites-center {
+    width: 86%;
+    height: 90%;
+    margin: 0 auto;
+    .favorites-center-item {
+      width: 100%;
+      height: 100%;
+
+      border-left: 1px solid rgb(232, 228, 228);
+      border-right: 1px solid rgb(232, 228, 228);
+      border-bottom: 1px solid rgb(232, 228, 228);
+      border-radius: 17px;
+      .swiper {
+        width: 100%;
+        height: 100%;
+      }
+
+      .swiper-slide {
+        text-align: center;
+        font-size: 18px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        .swiper-slide-item {
+          width: 100%;
+          height: 100%;
+          .swiper-slide-item-product {
+            width: 100%;
+            height: 33%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            column-gap: 15px;
+            img {
+              width: 86px;
+              height: 86px;
+              margin-right: 10px;
+            }
+            span {
+              font-size: 30px;
+              color: #19bfd3;
+              font-weight: bold;
+              font-family: yekan;
+            }
+            p {
+              width: 100%;
+              font-size: 12px;
+              -webkit-box-orient: vertical;
+              box-orient: vertical;
+              margin-left: 8px;
+            }
+          }
+        }
+      }
+
+      .swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  }
+}

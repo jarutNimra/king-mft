@@ -1,0 +1,188 @@
+.wonderfull {
+  width: 100%;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  .wonderfull-center {
+    width: 85%;
+    height: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 15px;
+    background-color: crimson;
+    .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: lightblue ;
+      border-radius: 10px 0 0 10px;
+      .swiper-slide-item {
+        width: 100%;
+        height: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+        background-color: crimson;
+        .image-1 {
+          width: 88px;
+          height: 88px;
+          display: block;
+          margin: 0 auto;
+        }
+        .clock {
+          width: 100%;
+          height: 30px;
+          display: flex;
+          justify-content: center;
+          flex-direction: row-reverse;
+          column-gap: 5px;
+          margin-top: 15px;
+          .hours,
+          .minute,
+          .second {
+            width: 30px;
+            height: 30px;
+            background-color: whitesmoke;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 18px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+          }
+          span {
+            color: whitesmoke;
+          }
+        }
+        .image-2 {
+          width: 80px;
+          height: 80px;
+          display: block;
+          margin: 15px auto;
+        }
+        a {
+          text-decoration-line: none;
+          font-size: 12px;
+          font-weight: bold;
+          color: whitesmoke;
+          font-family: yekan;
+        }
+      }
+      .swiper-slide-images {
+        width: 100%;
+        height: 100%;
+        background-color: lightblue;
+        padding-top: 10px;
+        img {
+          width: 132px;
+          height: 132px;
+          display: block;
+          margin: 10px auto;
+        }
+        p {
+          display: -webkit-box;
+          -webkit-box-orient: vertical;
+          box-orient: vertical;
+          -webkit-line-clamp: 2;
+          line-clamp: 2;
+          overflow: hidden;
+          font-family: yekan;
+          font-size: 13px;
+          width: 70%;
+          margin: 0 auto;
+          margin-bottom: 10px;
+        }
+        .discount {
+          width: 100%;
+          height: 30px;
+          background-color: aqua;
+          display: flex;
+          justify-content: space-around;
+          align-items: center;
+          flex-direction: row-reverse;
+          padding: 4px 10px;
+          box-sizing: border-box;
+          h3 {
+            font-family: yekan;
+            font-size: 14px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            position: relative;
+            right: 11px;
+            .price {
+              width: 16px;
+              height: 16px;
+            }
+          }
+          h4 {
+            font-family: yekan;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 2px 5px;
+            border-radius: 17px;
+            background-color: crimson;
+            color: whitesmoke;
+            position: relative;
+            left: 15px;
+          }
+        }
+        .real-price {
+          width: 80%;
+          height: 15px;
+          text-align: left;
+          font-size: 12px;
+          margin-top: 5px;
+          position: absolute;
+          right: 4px;
+          text-decoration: line-through;
+          color: deeppink;
+          font-weight: bold;
+        }
+      }
+      .swiper-slide-circle {
+        width: 52px;
+        height: 52px;
+        border: 1px solid black;
+        border-radius: 50%;
+        position: relative;
+        bottom: 30px;
+       
+
+        img {
+          padding-left: 10px;
+          padding-top: 10px;
+          box-sizing: border-box;
+        }
+        .swiper-slide-text {
+          width: 100px;
+          font-size: 14px;
+          text-decoration: none;
+          display: flex;
+          justify-content: center;
+          color: black;
+          margin-top: 12px;
+          position: relative;
+          left: 23px;
+          font-weight: bold;
+
+          
+        }
+      }
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}

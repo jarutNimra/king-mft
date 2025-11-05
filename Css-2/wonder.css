@@ -1,0 +1,208 @@
+.wonder{
+    width: 100%;
+    height: 400px;
+    
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    .wonder-center{
+        width: 90%;
+        height: 100%;
+        background-color:  #F4F4F4;
+        padding: 25px 0;
+        box-sizing: border-box;
+        border-radius: 14px;
+        .swiper {
+            width: 100%;
+            height: 100%;
+            border-radius: 16px;
+            
+            
+          }
+      
+          .swiper-slide {
+            text-align: center;
+            font-size: 18px;
+            background-color: #F4F4F4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+            .swiper-slide-item{
+                width: 100%;
+                height: 100%;
+                
+                
+                .swiper-slide-item-header{
+                    width: 100%;
+                    height: 100%;
+                    
+                    p{
+                        width: 100%;
+                        height: 32%;
+                        background-color: #F4F4F4;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        font-size: 23px;
+                        font-weight: bold;
+                        padding-top: 20px;
+                        box-sizing: border-box;
+                        position: relative;
+                        top: 10px;
+                        color: deeppink;
+
+                    }
+                   .discount{
+                    width: 100%;
+                    height: 35%;
+                    
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    img{
+                        width: 124px;
+                        height: 124px;
+                    }
+                   }
+                   .link{
+                    width: 100%;
+                    height: 40%;
+                    background-color: ;
+                    display: flex;
+                    justify-content: center;
+                    margin-top: 20px;
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    position: relative;
+                    left: 12px;
+                    
+                    img{
+                        width: 18px;
+                        height: 18px;
+                        position: relative;
+                        right: 85px;
+                        bottom: 20px;
+                        
+
+                    }
+                    a{
+                        color: deeppink;
+                        font-size: 15px;
+                        font-weight: bold;
+                    }
+                   }
+                }
+                
+
+            }
+            .swiper-slide-main{
+                width: 100%;
+                height: 100%;
+                border-radius: 10px;
+                background-color: white;
+                .swiper-slide-main-top{
+                    width: 100%;
+                    height: 10%;
+                 
+                    img{
+                        width: 64px;
+                        height: 14px;
+                        padding-top: 10px;
+                        padding-right: 10px;
+                    }
+                }
+            }
+            .swiper-slide-main-center{
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                img{
+                    width: 150px;
+                    height: 150px;
+                }
+
+            }
+            .swiper-slide-main-plus{
+                width: 100%;
+                height:1%;
+                .swiper-slide-main-plus-git{
+                    width: 26px;
+                    height: 26px;
+                    
+                    border-radius: 50%;
+                    border: 1px solid orangered;
+                    position: relative;
+                    bottom: 36px;
+                    right: 15px;
+                    
+                }
+            }
+            .swiper-slide-main-text{
+                width: 100%;
+                height: 20%;                            
+                padding-top: 12px;
+                display: flex;
+                justify-content: center;
+                p{
+                    font-size: 12px;
+                    font-weight: bold;
+                    color: rgb(44, 40, 40);
+                    padding-left: 25px;
+                }
+            }
+            .swiper-slide-main-bottom{
+                width: 100%;
+                height: 7%;
+                
+                display: flex;
+                justify-content: space-between;
+                
+                .swiper-slide-main-discount{
+                    width: 17px;
+                    height: 17px;
+                    border-radius: 7px;
+                    padding: 1px 8px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    background-color: red;
+                    position: relative;
+                    right: 8px;    
+                    div{
+                        font-size: 12px;
+                        font-weight: bold;
+                        color: whitesmoke;
+                        
+                    }
+
+                }
+                .swiper-slide-main-price{
+                    font-size: 15px;
+                    font-weight: bold;
+                    padding-left: 5px;
+                }
+            }
+            .swiper-slide-main-finaly{
+               width: 100%;
+               height: 4%;
+              
+               display: flex;
+               justify-content: flex-end;
+               text-decoration: line-through;
+               font-size: 12px;
+               p{
+                padding-left: 35px;
+               }
+            }
+
+
+          }
+      
+          .swiper-slide img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          }
+    }
+}

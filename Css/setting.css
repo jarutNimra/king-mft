@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face{
+ 
+   font-family: yekan;
+   src: url(../fonts/Qs_Iranyekan\ light.ttf);
+
+
+}
+@font-face{
+    font-family: nazanin;
+    src: url(../fonts/B-NAZANIN.TTF);
+}
+html,body{
+    font-family: yekan;
+    direction: rtl;
+    scroll-behavior: smooth;
+    
+}
+
+.swiper-button-prev, &  .swiper-button-prev, .swiper-rtl .swiper-button-next{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid lightgray;
+    background-color: white;
+}
+.swiper-button-prev, .swiper-button-next {
+    svg {
+        width: 40px;
+        height: 20px;
+        font-weight: bold;
+        color: red;
+        
+    }
+    .swiper-button-disabled{
+        opacity: 0 !important;
+    }
+    
